@@ -13,3 +13,11 @@ Plain HTML, CSS and JavaScript. No build step and no Node needed.
 
 To preview, open the folder in VS Code and use Live Server, or double click `index.html`.
 To publish, commit and push to the branch GitHub Pages serves from.
+
+
+git commands incase I forget
+
+- git status
+- git add .
+- git commit -m "Comments"
+- git push origin -u main
